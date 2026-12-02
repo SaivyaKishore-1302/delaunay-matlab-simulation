@@ -1,0 +1,9 @@
+{
+  "method": "Real mouse selection in the GLOBAL axes, a subsequent placement, and read-only inspection of physical simulation state and the visible move confirmation",
+  "coneIndex1Based": 51,
+  "before": [19.21714381, 13.79640620],
+  "after": [21.85970634, 17.09835343],
+  "simulationTimeAfterMove": 15.84,
+  "plannerStatusAfterResume": "Valid: Delaunay",
+  "note": "The user also interacted with the live test window; the recorded coordinate change and confirmation were verified before further scene changes."
+}

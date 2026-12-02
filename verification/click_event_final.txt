@@ -1,0 +1,1 @@
+Captured click selection/placement after redraw, live running state and non-pickable overlays passed.

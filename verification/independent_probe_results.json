@@ -1,0 +1,60 @@
+{
+  "notice": "Independent Python design probe, NOT MATLAB execution. RNG and some guard implementation differ.",
+  "tracks": {
+    "Oval": {
+      "length": 136.301380422811,
+      "boundary_errors": []
+    },
+    "Figure eight": {
+      "length": 201.1099323908266,
+      "boundary_errors": []
+    },
+    "Technical": {
+      "length": 273.24450965013165,
+      "boundary_errors": []
+    },
+    "High speed": {
+      "length": 212.24023266362403,
+      "boundary_errors": []
+    },
+    "Random": {
+      "length": 154.51105599086884,
+      "boundary_errors": []
+    },
+    "Hairpin": {
+      "length": 336.949745932155,
+      "boundary_errors": []
+    }
+  },
+  "laps": [
+    {
+      "perfect": true,
+      "completed": true,
+      "elapsed": 43.94,
+      "progress": 136.3157086825275,
+      "track_length": 136.301380422811,
+      "distance": 136.10842405595446,
+      "mean_cte": 0.04302511519865869,
+      "max_cte": 0.15109385421825708,
+      "valid_fraction": 1.0,
+      "status_counts": {
+        "valid": 440
+      }
+    },
+    {
+      "perfect": false,
+      "completed": true,
+      "elapsed": 45.300000000000004,
+      "progress": 136.34862628660082,
+      "track_length": 136.301380422811,
+      "distance": 136.13638581574818,
+      "mean_cte": 0.0401213192032213,
+      "max_cte": 0.1454941824775873,
+      "valid_fraction": 0.9933774834437086,
+      "status_counts": {
+        "short": 3,
+        "valid": 450
+      }
+    }
+  ]
+}

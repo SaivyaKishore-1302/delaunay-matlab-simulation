@@ -1,0 +1,27 @@
+[delaunay] seed 2685: Staggered sides ... SECTION PASSED | 28.0 m | collisions 0 | 11.0 ms
+[delaunay] seed 2685: Irregular spacing ... SECTION PASSED | 28.0 m | collisions 0 | 8.1 ms
+[delaunay] seed 2685: Random missing blue ... UNRESOLVED STOP | 0.0 m | collisions 0 | 1.5 ms
+[delaunay] seed 2685: Missing yellow section ... UNRESOLVED STOP | 10.0 m | collisions 0 | 3.3 ms
+[delaunay] seed 2685: One side unseen ... UNRESOLVED STOP | 0.0 m | collisions 0 | 0.9 ms
+[delaunay] seed 2685: Blue displaced inward ... SECTION PASSED | 28.0 m | collisions 0 | 5.0 ms
+[delaunay] seed 2685: Yellow displaced inward ... SECTION PASSED | 28.1 m | collisions 0 | 4.5 ms
+[delaunay] seed 2685: Sparse cones ... UNRESOLVED STOP | 0.0 m | collisions 0 | 1.0 ms
+[delaunay] seed 2685: False detections ... SECTION PASSED | 28.0 m | collisions 0 | 6.0 ms
+[delaunay] seed 2685: Delaunay gate dropout ... UNRESOLVED STOP | 0.0 m | collisions 0 | 2.2 ms
+[delaunay] seed 2685: Figure eight overpass ... UNRESOLVED STOP | 30.2 m | collisions 0 | 6.0 ms
+[delaunay] seed 2685: Combined disturbances ... SECTION PASSED | 28.0 m | collisions 0 | 6.6 ms
+Passed objectives: 6/12. Collision-free: 12/12.
+[hybrid] seed 2685: Staggered sides ... SECTION PASSED | 28.0 m | collisions 0 | 11.6 ms
+[hybrid] seed 2685: Irregular spacing ... SECTION PASSED | 28.0 m | collisions 0 | 9.4 ms
+[hybrid] seed 2685: Random missing blue ... SECTION PASSED | 28.0 m | collisions 0 | 7.0 ms
+[hybrid] seed 2685: Missing yellow section ... SECTION PASSED | 28.0 m | collisions 0 | 6.3 ms
+[hybrid] seed 2685: One side unseen ... SECTION PASSED | 28.0 m | collisions 0 | 4.5 ms
+[hybrid] seed 2685: Blue displaced inward ... SECTION PASSED | 28.0 m | collisions 0 | 14.7 ms
+[hybrid] seed 2685: Yellow displaced inward ... SECTION PASSED | 28.0 m | collisions 0 | 13.5 ms
+[hybrid] seed 2685: Sparse cones ... SECTION PASSED | 28.0 m | collisions 0 | 3.0 ms
+[hybrid] seed 2685: False detections ... SECTION PASSED | 28.0 m | collisions 0 | 11.8 ms
+[hybrid] seed 2685: Delaunay gate dropout ... SECTION PASSED | 28.1 m | collisions 0 | 5.4 ms
+[hybrid] seed 2685: Figure eight overpass ... SECTION PASSED | 75.1 m | collisions 0 | 9.6 ms
+[hybrid] seed 2685: Combined disturbances ... SECTION PASSED | 28.0 m | collisions 0 | 9.4 ms
+Passed objectives: 12/12. Collision-free: 12/12.
+UI, animated timer, reset, stepping, scenario load, visible controls and recovery toggle passed.

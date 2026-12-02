@@ -1,0 +1,2 @@
+strategy,seed,success,lapComplete,laps,reason,elapsed,distance,collisionCount,collisionsPer100m,boundaryViolations,meanReconstructionError,maxReconstructionError,rmsReconstructionError,meanCrossTrackError,maxCrossTrackError,meanPlanningMs,validPlanRate,validGateRate
+3,2685,1,1,1,Course completed,42.040000000001,136.022364288389,0,0,0,0.0377962423378223,0.517590469028802,0.051090543083193,0.046096667852035,0.225577298736731,10.1935498812352,0.997624703087886,1
