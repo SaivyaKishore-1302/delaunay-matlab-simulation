@@ -1,0 +1,10 @@
+{
+  "source_files": 34,
+  "source_lines": 1386,
+  "entrypoints": "pass",
+  "required_modules": "pass",
+  "no_placeholders": "pass",
+  "autonomy_reference_isolation": "pass",
+  "matlab_executed": false,
+  "limitation": "Text-level checks cannot establish MATLAB syntax or runtime correctness."
+}

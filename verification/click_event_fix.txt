@@ -1,0 +1,2 @@
+Captured click selection/placement after redraw, live running state and non-pickable overlays passed.
+UI, animated timer, reset, stepping, scenario load, visible controls and recovery toggle passed.

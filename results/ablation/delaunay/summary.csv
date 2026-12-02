@@ -1,0 +1,13 @@
+scenario,seed,mode,expected,outcome,passed,progress,distance,elapsed,collisions,boundaryEvents,maxCTE,meanPlanMs,voronoiSelections,boundarySelections,delaunaySelections,escapeSelections,virtualPlans,anomalyPlans,safetyBrakes,reason
+Staggered sides,2685,delaunay,progress,SECTION PASSED,1,28.03263905069,28.0328062108871,8.35999999999991,0,0,0.0210993241080807,10.9815833333333,0,0,83,0,0,0,0,Valid: Delaunay
+Irregular spacing,2685,delaunay,progress,SECTION PASSED,1,28.0053875877489,28.0054398697651,8.21999999999991,0,0,0.0208762963052124,8.08457469879518,0,0,83,0,0,0,0,Valid: Delaunay
+Random missing blue,2685,delaunay,progress,UNRESOLVED STOP,0,0,0,8.01999999999992,0,0,0,1.46961234567901,0,0,0,0,0,0,0,Stopped: No nearby forward gate
+Missing yellow section,2685,delaunay,progress,UNRESOLVED STOP,0,9.96769616513164,9.96772255083726,11.2199999999998,0,0,0.0175556700924889,3.3454982300885,0,0,33,0,0,0,0,Stopped: Observed route is too short
+One side unseen,2685,delaunay,progress,UNRESOLVED STOP,0,0,0,8.01999999999992,0,0,0,0.866116049382716,0,0,0,0,0,0,0,Stopped: No valid cross-track edges
+Blue displaced inward,2685,delaunay,progress,SECTION PASSED,1,28.0083607898108,28.1220863260369,15.8399999999998,0,0,0.739073785118514,5.00708427672956,0,0,159,0,0,0,0,Valid: Delaunay
+Yellow displaced inward,2685,delaunay,progress,SECTION PASSED,1,28.0644130809955,28.1798693130503,15.8799999999998,0,0,0.724001440265701,4.4573679245283,0,0,159,0,0,0,0,Valid: Delaunay
+Sparse cones,2685,delaunay,progress,UNRESOLVED STOP,0,0,0,8.01999999999992,0,0,0,0.958817283950617,0,0,0,0,0,0,0,Stopped: Observed route is too short
+False detections,2685,delaunay,progress,SECTION PASSED,1,28.0054760131419,28.0157251042174,13.6799999999998,0,0,0.190937602682101,5.96264087591241,0,0,119,0,0,0,0,Valid: Delaunay
+Delaunay gate dropout,2685,delaunay,progress,UNRESOLVED STOP,0,0,0,8.01999999999992,0,0,0,2.16991604938272,0,0,0,0,0,0,0,Stopped: Observed route is too short
+Figure eight overpass,2685,delaunay,progress,UNRESOLVED STOP,0,30.2440962714948,30.0100717271186,25.7199999999995,0,0,0.342206515369129,6.03472209302326,0,0,127,0,0,0,0,Stopped: Observed route is too short
+Combined disturbances,2685,delaunay,progress,SECTION PASSED,1,28.0119321870866,28.0120894735171,9.69999999999988,0,0,0.0217257310519208,6.60204226804124,0,0,95,0,0,0,0,Valid: Delaunay

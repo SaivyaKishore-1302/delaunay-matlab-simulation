@@ -1,0 +1,136 @@
+            parsedFunctions: 54
+       scenariosConstructed: 37
+           staggerInvariant: 1
+           virtualLifecycle: 1
+             voronoiChecked: 1
+       physicalMapIsolation: 1
+    rigidTransformInvariant: 1
+
+All hybrid invariants passed.
+MATLAB parsed 54 source files.
+    sourceFilesParsed: 54
+                smoke: [1×1 struct]
+              fullLap: [1×1 struct]
+
+All requested demo assertions passed.
+Displacement regression: x 59.05 m, speed 2.79 m/s, Course completed
+    displacedRun: [1×1 struct]
+        detected: 1
+        detoured: 1
+    safetyBraked: 0
+      blockedRun: [1×1 struct]
+
+All recovery assertions passed.
+UI, animated timer, reset, stepping, scenario load, visible controls and recovery toggle passed.
+[hybrid] seed 2685: Nominal noisy oval ... LAP COMPLETE | 136.3 m | collisions 0 | 10.6 ms
+[hybrid] seed 2685: Staggered sides ... SECTION PASSED | 28.0 m | collisions 0 | 8.2 ms
+[hybrid] seed 2685: Irregular spacing ... SECTION PASSED | 28.0 m | collisions 0 | 7.5 ms
+[hybrid] seed 2685: Lateral jitter ... SECTION PASSED | 28.0 m | collisions 0 | 7.4 ms
+[hybrid] seed 2685: Random missing blue ... SECTION PASSED | 28.0 m | collisions 0 | 5.9 ms
+[hybrid] seed 2685: Missing yellow section ... SECTION PASSED | 28.0 m | collisions 0 | 5.8 ms
+[hybrid] seed 2685: One side unseen ... SECTION PASSED | 28.0 m | collisions 0 | 4.9 ms
+[hybrid] seed 2685: Both sides gap ... EXPECTED STOP | 8.6 m | collisions 0 | 2.2 ms
+[hybrid] seed 2685: Blue displaced inward ... SECTION PASSED | 28.0 m | collisions 0 | 13.4 ms
+[hybrid] seed 2685: Yellow displaced inward ... SECTION PASSED | 28.0 m | collisions 0 | 13.4 ms
+[hybrid] seed 2685: Blue displaced outward ... SECTION PASSED | 28.0 m | collisions 0 | 7.0 ms
+[hybrid] seed 2685: Adjacent displaced cones ... SECTION PASSED | 28.0 m | collisions 0 | 9.6 ms
+[hybrid] seed 2685: Blocked corridor ... EXPECTED STOP | 15.6 m | collisions 0 | 14.1 ms
+[hybrid] seed 2685: Too narrow corridor ... EXPECTED STOP | 0.0 m | collisions 0 | 1.8 ms
+[hybrid] seed 2685: Variable width ... SECTION PASSED | 28.0 m | collisions 0 | 7.0 ms
+[hybrid] seed 2685: Colour measurement errors ... SECTION PASSED | 28.0 m | collisions 0 | 7.5 ms
+[hybrid] seed 2685: Mislabelled physical cone ... SECTION PASSED | 28.1 m | collisions 0 | 7.2 ms
+[hybrid] seed 2685: Sparse cones ... SECTION PASSED | 28.0 m | collisions 0 | 2.6 ms
+[hybrid] seed 2685: Dense cones ... SECTION PASSED | 28.1 m | collisions 0 | 12.7 ms
+[hybrid] seed 2685: False detections ... SECTION PASSED | 28.0 m | collisions 0 | 12.8 ms
+[hybrid] seed 2685: Heavy range noise ... SECTION PASSED | 28.0 m | collisions 0 | 10.6 ms
+[hybrid] seed 2685: Localization drift ... SECTION PASSED | 28.0 m | collisions 0 | 6.9 ms
+[hybrid] seed 2685: Planner geometry noise ... SECTION PASSED | 28.0 m | collisions 0 | 7.1 ms
+[hybrid] seed 2685: Delaunay gate dropout ... SECTION PASSED | 28.1 m | collisions 0 | 5.4 ms
+[hybrid] seed 2685: Short sensor outage ... SECTION PASSED | 28.1 m | collisions 0 | 7.3 ms
+[hybrid] seed 2685: Long sensor outage ... EXPECTED STOP | 23.5 m | collisions 0 | 6.2 ms
+[hybrid] seed 2685: Narrow field of view ... SECTION PASSED | 28.1 m | collisions 0 | 6.4 ms
+[hybrid] seed 2685: Short sensing range ... SECTION PASSED | 28.1 m | collisions 0 | 2.9 ms
+[hybrid] seed 2685: High requested speed ... SECTION PASSED | 28.0 m | collisions 0 | 6.7 ms
+[hybrid] seed 2685: Hairpin ... SECTION PASSED | 80.1 m | collisions 0 | 8.5 ms
+[hybrid] seed 2685: S bend ... SECTION PASSED | 55.0 m | collisions 0 | 9.4 ms
+[hybrid] seed 2685: Figure eight overpass ... SECTION PASSED | 75.1 m | collisions 0 | 12.4 ms
+[hybrid] seed 2685: Moving cone event ... SECTION PASSED | 28.0 m | collisions 0 | 14.7 ms
+[hybrid] seed 2685: Combined disturbances ... SECTION PASSED | 28.0 m | collisions 0 | 7.9 ms
+[hybrid] seed 2685: Entire blue side shifted ... SECTION PASSED | 28.0 m | collisions 0 | 8.5 ms
+[hybrid] seed 2685: Both sides unseen ... EXPECTED STOP | 0.0 m | collisions 0 | 0.5 ms
+[hybrid] seed 2685: Duplicate detections ... SECTION PASSED | 28.1 m | collisions 0 | 7.9 ms
+[hybrid] seed 2686: Nominal noisy oval ... LAP COMPLETE | 136.3 m | collisions 0 | 9.7 ms
+[hybrid] seed 2686: Staggered sides ... SECTION PASSED | 28.0 m | collisions 0 | 7.4 ms
+[hybrid] seed 2686: Irregular spacing ... SECTION PASSED | 28.1 m | collisions 0 | 8.3 ms
+[hybrid] seed 2686: Lateral jitter ... SECTION PASSED | 28.0 m | collisions 0 | 9.6 ms
+[hybrid] seed 2686: Random missing blue ... SECTION PASSED | 28.1 m | collisions 0 | 8.7 ms
+[hybrid] seed 2686: Missing yellow section ... SECTION PASSED | 28.0 m | collisions 0 | 6.4 ms
+[hybrid] seed 2686: One side unseen ... SECTION PASSED | 28.0 m | collisions 0 | 4.6 ms
+[hybrid] seed 2686: Both sides gap ... EXPECTED STOP | 7.2 m | collisions 0 | 1.6 ms
+[hybrid] seed 2686: Blue displaced inward ... SECTION PASSED | 28.0 m | collisions 0 | 14.1 ms
+[hybrid] seed 2686: Yellow displaced inward ... SECTION PASSED | 28.0 m | collisions 0 | 15.1 ms
+[hybrid] seed 2686: Blue displaced outward ... SECTION PASSED | 28.0 m | collisions 0 | 10.1 ms
+[hybrid] seed 2686: Adjacent displaced cones ... SECTION PASSED | 28.0 m | collisions 0 | 12.3 ms
+[hybrid] seed 2686: Blocked corridor ... EXPECTED STOP | 15.6 m | collisions 0 | 21.6 ms
+[hybrid] seed 2686: Too narrow corridor ... EXPECTED STOP | 0.0 m | collisions 0 | 1.6 ms
+[hybrid] seed 2686: Variable width ... SECTION PASSED | 28.1 m | collisions 0 | 9.9 ms
+[hybrid] seed 2686: Colour measurement errors ... SECTION PASSED | 28.1 m | collisions 0 | 9.7 ms
+[hybrid] seed 2686: Mislabelled physical cone ... SECTION PASSED | 28.0 m | collisions 0 | 10.1 ms
+[hybrid] seed 2686: Sparse cones ... SECTION PASSED | 28.0 m | collisions 0 | 2.9 ms
+[hybrid] seed 2686: Dense cones ... SECTION PASSED | 28.1 m | collisions 0 | 13.4 ms
+[hybrid] seed 2686: False detections ... SECTION PASSED | 28.0 m | collisions 0 | 12.0 ms
+[hybrid] seed 2686: Heavy range noise ... SECTION PASSED | 28.0 m | collisions 0 | 20.3 ms
+[hybrid] seed 2686: Localization drift ... SECTION PASSED | 28.1 m | collisions 0 | 12.6 ms
+[hybrid] seed 2686: Planner geometry noise ... SECTION PASSED | 28.0 m | collisions 0 | 9.9 ms
+[hybrid] seed 2686: Delaunay gate dropout ... SECTION PASSED | 28.0 m | collisions 0 | 6.8 ms
+[hybrid] seed 2686: Short sensor outage ... SECTION PASSED | 28.1 m | collisions 0 | 7.9 ms
+[hybrid] seed 2686: Long sensor outage ... EXPECTED STOP | 23.9 m | collisions 0 | 8.1 ms
+[hybrid] seed 2686: Narrow field of view ... SECTION PASSED | 28.0 m | collisions 0 | 7.4 ms
+[hybrid] seed 2686: Short sensing range ... SECTION PASSED | 28.0 m | collisions 0 | 4.1 ms
+[hybrid] seed 2686: High requested speed ... SECTION PASSED | 28.0 m | collisions 0 | 7.2 ms
+[hybrid] seed 2686: Hairpin ... SECTION PASSED | 80.0 m | collisions 0 | 8.8 ms
+[hybrid] seed 2686: S bend ... SECTION PASSED | 55.0 m | collisions 0 | 8.1 ms
+[hybrid] seed 2686: Figure eight overpass ... SECTION PASSED | 75.0 m | collisions 0 | 9.1 ms
+[hybrid] seed 2686: Moving cone event ... SECTION PASSED | 28.0 m | collisions 0 | 14.2 ms
+[hybrid] seed 2686: Combined disturbances ... SECTION PASSED | 28.0 m | collisions 0 | 8.6 ms
+[hybrid] seed 2686: Entire blue side shifted ... SECTION PASSED | 28.1 m | collisions 0 | 9.3 ms
+[hybrid] seed 2686: Both sides unseen ... EXPECTED STOP | 0.0 m | collisions 0 | 0.6 ms
+[hybrid] seed 2686: Duplicate detections ... SECTION PASSED | 28.1 m | collisions 0 | 10.4 ms
+[hybrid] seed 3101: Nominal noisy oval ... LAP COMPLETE | 136.3 m | collisions 0 | 10.1 ms
+[hybrid] seed 3101: Staggered sides ... SECTION PASSED | 28.0 m | collisions 0 | 6.0 ms
+[hybrid] seed 3101: Irregular spacing ... SECTION PASSED | 28.1 m | collisions 0 | 5.8 ms
+[hybrid] seed 3101: Lateral jitter ... SECTION PASSED | 28.0 m | collisions 0 | 6.1 ms
+[hybrid] seed 3101: Random missing blue ... SECTION PASSED | 28.0 m | collisions 0 | 5.1 ms
+[hybrid] seed 3101: Missing yellow section ... SECTION PASSED | 28.0 m | collisions 0 | 16.9 ms
+[hybrid] seed 3101: One side unseen ... SECTION PASSED | 28.0 m | collisions 0 | 5.9 ms
+[hybrid] seed 3101: Both sides gap ... EXPECTED STOP | 7.9 m | collisions 0 | 1.6 ms
+[hybrid] seed 3101: Blue displaced inward ... SECTION PASSED | 28.0 m | collisions 0 | 14.8 ms
+[hybrid] seed 3101: Yellow displaced inward ... SECTION PASSED | 28.0 m | collisions 0 | 16.6 ms
+[hybrid] seed 3101: Blue displaced outward ... SECTION PASSED | 28.0 m | collisions 0 | 7.0 ms
+[hybrid] seed 3101: Adjacent displaced cones ... SECTION PASSED | 28.0 m | collisions 0 | 8.5 ms
+[hybrid] seed 3101: Blocked corridor ... EXPECTED STOP | 15.7 m | collisions 0 | 13.0 ms
+[hybrid] seed 3101: Too narrow corridor ... EXPECTED STOP | 0.0 m | collisions 0 | 1.2 ms
+[hybrid] seed 3101: Variable width ... SECTION PASSED | 28.0 m | collisions 0 | 6.5 ms
+[hybrid] seed 3101: Colour measurement errors ... SECTION PASSED | 28.0 m | collisions 0 | 5.5 ms
+[hybrid] seed 3101: Mislabelled physical cone ... SECTION PASSED | 28.0 m | collisions 0 | 5.6 ms
+[hybrid] seed 3101: Sparse cones ... SECTION PASSED | 28.0 m | collisions 0 | 2.1 ms
+[hybrid] seed 3101: Dense cones ... SECTION PASSED | 28.0 m | collisions 0 | 11.0 ms
+[hybrid] seed 3101: False detections ... SECTION PASSED | 28.0 m | collisions 0 | 11.1 ms
+[hybrid] seed 3101: Heavy range noise ... SECTION PASSED | 28.0 m | collisions 0 | 13.5 ms
+[hybrid] seed 3101: Localization drift ... SECTION PASSED | 28.0 m | collisions 0 | 8.1 ms
+[hybrid] seed 3101: Planner geometry noise ... SECTION PASSED | 28.0 m | collisions 0 | 9.0 ms
+[hybrid] seed 3101: Delaunay gate dropout ... SECTION PASSED | 28.1 m | collisions 0 | 5.9 ms
+[hybrid] seed 3101: Short sensor outage ... SECTION PASSED | 28.0 m | collisions 0 | 9.9 ms
+[hybrid] seed 3101: Long sensor outage ... EXPECTED STOP | 23.8 m | collisions 0 | 9.6 ms
+[hybrid] seed 3101: Narrow field of view ... SECTION PASSED | 28.1 m | collisions 0 | 8.4 ms
+[hybrid] seed 3101: Short sensing range ... SECTION PASSED | 28.0 m | collisions 0 | 4.2 ms
+[hybrid] seed 3101: High requested speed ... SECTION PASSED | 28.0 m | collisions 0 | 9.3 ms
+[hybrid] seed 3101: Hairpin ... SECTION PASSED | 80.0 m | collisions 0 | 12.1 ms
+[hybrid] seed 3101: S bend ... SECTION PASSED | 55.0 m | collisions 0 | 8.8 ms
+[hybrid] seed 3101: Figure eight overpass ... SECTION PASSED | 75.0 m | collisions 0 | 13.0 ms
+[hybrid] seed 3101: Moving cone event ... SECTION PASSED | 28.0 m | collisions 0 | 15.2 ms
+[hybrid] seed 3101: Combined disturbances ... SECTION PASSED | 28.0 m | collisions 0 | 8.0 ms
+[hybrid] seed 3101: Entire blue side shifted ... SECTION PASSED | 28.1 m | collisions 0 | 6.8 ms
+[hybrid] seed 3101: Both sides unseen ... EXPECTED STOP | 0.0 m | collisions 0 | 0.3 ms
+[hybrid] seed 3101: Duplicate detections ... SECTION PASSED | 28.0 m | collisions 0 | 7.4 ms
+Passed objectives: 111/111. Collision-free: 111/111.

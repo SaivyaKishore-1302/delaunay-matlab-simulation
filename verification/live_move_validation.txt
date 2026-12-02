@@ -1,0 +1,13 @@
+        editTime: 8.0200
+       editedRun: [1×1 struct]
+     waitedUntil: 20.0200
+    recoveredRun: [1×1 struct]
+
+Live-edit map preservation, safe waiting and automatic recovery passed.
+UI, animated timer, reset, stepping, scenario load, visible controls and recovery toggle passed.
+MATLAB parsed 56 source files.
+    sourceFilesParsed: 56
+                smoke: [1×1 struct]
+              fullLap: [1×1 struct]
+
+All requested demo assertions passed.
